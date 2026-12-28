@@ -79,9 +79,8 @@ Anything helps!
 
 <img src="public/images/family.jpg" alt="api-testing" height="200" width="200"/>
 
-- 🏢 I’m a Sr Solutions Architect at Sauce Labs
+- 🏢 I’m a Staff Developer Advocate at Temporal
 - 🔭 I’m the founder of [Ultimate QA](https://ultimateqa.com/)
-- 🌱 I’m currently working on [Sauce Bindings](https://github.com/saucelabs/sauce_bindings)
 - 💬 Ask me about environmentalism, veganism, test automation, and fitness
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: I'm a vegan that's super pasionate about saving the planet, saving animals, and helping underpriveleged communities
